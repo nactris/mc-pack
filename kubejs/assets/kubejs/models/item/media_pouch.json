@@ -1,0 +1,20 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "kubejs:item/media_pouch"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "hexcasting:media": 0.5
+      },
+      "model": "kubejs:item/media_pouch_half"
+    },
+    {
+      "predicate": {
+        "hexcasting:media": 0.75
+      },
+      "model": "kubejs:item/media_pouch_full"
+    }
+  ]
+}
